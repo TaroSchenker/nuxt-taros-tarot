@@ -1,0 +1,43 @@
+{
+  "name": "nuxt-taros-tarot",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Nuxt 3/4 module providing a deterministic 78-card Rider-Waite-Smith tarot composable, daily card component, and spread helper.",
+  "main": "./src/module.mjs",
+  "exports": {
+    ".": "./src/module.mjs",
+    "./deck": "./src/runtime/deck.mjs"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/deck.test.mjs"
+  },
+  "keywords": [
+    "nuxt",
+    "nuxt-module",
+    "nuxt3",
+    "nuxt4",
+    "vue",
+    "tarot",
+    "rider-waite-smith"
+  ],
+  "author": "Taro's Tarot <contact@tarostarot.com> (https://tarostarot.com/)",
+  "homepage": "https://tarostarot.com/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TaroSchenker/nuxt-taros-tarot.git"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "nuxt": "^3.0.0 || ^4.0.0"
+  },
+  "peerDependenciesMeta": {
+    "nuxt": {
+      "optional": true
+    }
+  }
+}
